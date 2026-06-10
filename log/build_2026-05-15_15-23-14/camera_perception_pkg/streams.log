@@ -1,0 +1,27 @@
+[1.112s] Invoking command in '/home/laptop_jhp/ros2_ws/build/camera_perception_pkg': PYTHONPATH=/home/laptop_jhp/ros2_ws/build/camera_perception_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/laptop_jhp/ros2_ws/install/camera_perception_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/laptop_jhp/ros2_ws/build/camera_perception_pkg/build --no-deps symlink_data
+[1.281s] running develop
+[1.376s] running egg_info
+[1.376s] creating camera_perception_pkg.egg-info
+[1.377s] writing camera_perception_pkg.egg-info/PKG-INFO
+[1.377s] writing dependency_links to camera_perception_pkg.egg-info/dependency_links.txt
+[1.377s] writing entry points to camera_perception_pkg.egg-info/entry_points.txt
+[1.377s] writing requirements to camera_perception_pkg.egg-info/requires.txt
+[1.377s] writing top-level names to camera_perception_pkg.egg-info/top_level.txt
+[1.377s] writing manifest file 'camera_perception_pkg.egg-info/SOURCES.txt'
+[1.378s] reading manifest file 'camera_perception_pkg.egg-info/SOURCES.txt'
+[1.378s] writing manifest file 'camera_perception_pkg.egg-info/SOURCES.txt'
+[1.379s] running build_ext
+[1.379s] Creating /home/laptop_jhp/ros2_ws/install/camera_perception_pkg/lib/python3.10/site-packages/camera-perception-pkg.egg-link (link to .)
+[1.379s] Installing image_publisher_node script to /home/laptop_jhp/ros2_ws/install/camera_perception_pkg/lib/camera_perception_pkg
+[1.380s] Installing lane_info_extractor_node script to /home/laptop_jhp/ros2_ws/install/camera_perception_pkg/lib/camera_perception_pkg
+[1.380s] Installing traffic_light_detector_node script to /home/laptop_jhp/ros2_ws/install/camera_perception_pkg/lib/camera_perception_pkg
+[1.380s] Installing yolov8_node script to /home/laptop_jhp/ros2_ws/install/camera_perception_pkg/lib/camera_perception_pkg
+[1.380s] 
+[1.380s] Installed /home/laptop_jhp/ros2_ws/build/camera_perception_pkg
+[1.380s] running symlink_data
+[1.380s] creating /home/laptop_jhp/ros2_ws/install/camera_perception_pkg/share/ament_index
+[1.380s] creating /home/laptop_jhp/ros2_ws/install/camera_perception_pkg/share/ament_index/resource_index
+[1.380s] creating /home/laptop_jhp/ros2_ws/install/camera_perception_pkg/share/ament_index/resource_index/packages
+[1.380s] symbolically linking /home/laptop_jhp/ros2_ws/build/camera_perception_pkg/resource/camera_perception_pkg -> /home/laptop_jhp/ros2_ws/install/camera_perception_pkg/share/ament_index/resource_index/packages
+[1.381s] symbolically linking /home/laptop_jhp/ros2_ws/build/camera_perception_pkg/package.xml -> /home/laptop_jhp/ros2_ws/install/camera_perception_pkg/share/camera_perception_pkg
+[1.413s] Invoked command in '/home/laptop_jhp/ros2_ws/build/camera_perception_pkg' returned '0': PYTHONPATH=/home/laptop_jhp/ros2_ws/build/camera_perception_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/laptop_jhp/ros2_ws/install/camera_perception_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/laptop_jhp/ros2_ws/build/camera_perception_pkg/build --no-deps symlink_data

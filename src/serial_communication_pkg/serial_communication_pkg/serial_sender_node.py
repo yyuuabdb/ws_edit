@@ -19,7 +19,7 @@ PORT='/dev/ttyACM0'
 
 ser = serial.Serial(PORT, 9600, timeout=1)
 time.sleep(1)
-
+print("="*20)
 class SerialSenderNode(Node):
   def __init__(self, sub_topic=SUB_TOPIC_NAME):
     super().__init__('serial_sender_node')

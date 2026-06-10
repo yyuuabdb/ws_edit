@@ -1,0 +1,18 @@
+running develop
+/home/laptop_jhp/.local/lib/python3.10/site-packages/setuptools/command/easy_install.py:324: UserWarning: Unbuilt egg for serial-communication-pkg 0.0.0 (/home/laptop_jhp/ros2_ws/build/serial_communication_pkg)
+  self.local_index = Environment(self.shadow_path + sys.path)
+running egg_info
+writing debug_pkg.egg-info/PKG-INFO
+writing dependency_links to debug_pkg.egg-info/dependency_links.txt
+writing entry points to debug_pkg.egg-info/entry_points.txt
+writing requirements to debug_pkg.egg-info/requires.txt
+writing top-level names to debug_pkg.egg-info/top_level.txt
+reading manifest file 'debug_pkg.egg-info/SOURCES.txt'
+writing manifest file 'debug_pkg.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/laptop_jhp/ros2_ws/install/debug_pkg/lib/python3.10/site-packages/debug-pkg.egg-link (link to .)
+Installing path_visualizer_node script to /home/laptop_jhp/ros2_ws/install/debug_pkg/lib/debug_pkg
+Installing yolov8_visualizer_node script to /home/laptop_jhp/ros2_ws/install/debug_pkg/lib/debug_pkg
+
+Installed /home/laptop_jhp/ros2_ws/build/debug_pkg
+running symlink_data

@@ -1,0 +1,19 @@
+[1.137s] Invoking command in '/home/laptop_jhp/ros2_ws/build/decision_making_pkg': PYTHONPATH=/home/laptop_jhp/ros2_ws/build/decision_making_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/laptop_jhp/ros2_ws/install/decision_making_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/laptop_jhp/ros2_ws/build/decision_making_pkg/build --no-deps symlink_data
+[1.315s] running develop
+[1.415s] running egg_info
+[1.415s] writing decision_making_pkg.egg-info/PKG-INFO
+[1.415s] writing dependency_links to decision_making_pkg.egg-info/dependency_links.txt
+[1.415s] writing entry points to decision_making_pkg.egg-info/entry_points.txt
+[1.415s] writing requirements to decision_making_pkg.egg-info/requires.txt
+[1.415s] writing top-level names to decision_making_pkg.egg-info/top_level.txt
+[1.416s] reading manifest file 'decision_making_pkg.egg-info/SOURCES.txt'
+[1.417s] writing manifest file 'decision_making_pkg.egg-info/SOURCES.txt'
+[1.418s] running build_ext
+[1.418s] Creating /home/laptop_jhp/ros2_ws/install/decision_making_pkg/lib/python3.10/site-packages/decision-making-pkg.egg-link (link to .)
+[1.418s] Installing motion_planner_node script to /home/laptop_jhp/ros2_ws/install/decision_making_pkg/lib/decision_making_pkg
+[1.418s] Installing parking_node script to /home/laptop_jhp/ros2_ws/install/decision_making_pkg/lib/decision_making_pkg
+[1.418s] Installing path_planner_node script to /home/laptop_jhp/ros2_ws/install/decision_making_pkg/lib/decision_making_pkg
+[1.418s] 
+[1.418s] Installed /home/laptop_jhp/ros2_ws/build/decision_making_pkg
+[1.419s] running symlink_data
+[1.439s] Invoked command in '/home/laptop_jhp/ros2_ws/build/decision_making_pkg' returned '0': PYTHONPATH=/home/laptop_jhp/ros2_ws/build/decision_making_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/laptop_jhp/ros2_ws/install/decision_making_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/laptop_jhp/ros2_ws/build/decision_making_pkg/build --no-deps symlink_data

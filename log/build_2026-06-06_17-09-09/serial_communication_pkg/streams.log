@@ -1,0 +1,17 @@
+[1.167s] Invoking command in '/home/laptop_jhp/ros2_ws/build/serial_communication_pkg': PYTHONPATH=/home/laptop_jhp/ros2_ws/build/serial_communication_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/laptop_jhp/ros2_ws/install/serial_communication_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/laptop_jhp/ros2_ws/build/serial_communication_pkg/build --no-deps symlink_data
+[1.342s] running develop
+[1.442s] running egg_info
+[1.442s] writing serial_communication_pkg.egg-info/PKG-INFO
+[1.442s] writing dependency_links to serial_communication_pkg.egg-info/dependency_links.txt
+[1.442s] writing entry points to serial_communication_pkg.egg-info/entry_points.txt
+[1.442s] writing requirements to serial_communication_pkg.egg-info/requires.txt
+[1.442s] writing top-level names to serial_communication_pkg.egg-info/top_level.txt
+[1.443s] reading manifest file 'serial_communication_pkg.egg-info/SOURCES.txt'
+[1.444s] writing manifest file 'serial_communication_pkg.egg-info/SOURCES.txt'
+[1.445s] running build_ext
+[1.445s] Creating /home/laptop_jhp/ros2_ws/install/serial_communication_pkg/lib/python3.10/site-packages/serial-communication-pkg.egg-link (link to .)
+[1.446s] Installing serial_sender_node script to /home/laptop_jhp/ros2_ws/install/serial_communication_pkg/lib/serial_communication_pkg
+[1.446s] 
+[1.446s] Installed /home/laptop_jhp/ros2_ws/build/serial_communication_pkg
+[1.446s] running symlink_data
+[1.480s] Invoked command in '/home/laptop_jhp/ros2_ws/build/serial_communication_pkg' returned '0': PYTHONPATH=/home/laptop_jhp/ros2_ws/build/serial_communication_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/laptop_jhp/ros2_ws/install/serial_communication_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/laptop_jhp/ros2_ws/build/serial_communication_pkg/build --no-deps symlink_data

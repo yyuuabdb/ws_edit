@@ -1,0 +1,18 @@
+running develop
+/home/laptop_jhp/.local/lib/python3.10/site-packages/setuptools/command/easy_install.py:324: UserWarning: Unbuilt egg for camera-perception-pkg 0.0.0 (/home/laptop_jhp/ros2_ws/build/camera_perception_pkg)
+  self.local_index = Environment(self.shadow_path + sys.path)
+running egg_info
+writing decision_making_pkg.egg-info/PKG-INFO
+writing dependency_links to decision_making_pkg.egg-info/dependency_links.txt
+writing entry points to decision_making_pkg.egg-info/entry_points.txt
+writing requirements to decision_making_pkg.egg-info/requires.txt
+writing top-level names to decision_making_pkg.egg-info/top_level.txt
+reading manifest file 'decision_making_pkg.egg-info/SOURCES.txt'
+writing manifest file 'decision_making_pkg.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/laptop_jhp/ros2_ws/install/decision_making_pkg/lib/python3.10/site-packages/decision-making-pkg.egg-link (link to .)
+Installing motion_planner_node script to /home/laptop_jhp/ros2_ws/install/decision_making_pkg/lib/decision_making_pkg
+Installing path_planner_node script to /home/laptop_jhp/ros2_ws/install/decision_making_pkg/lib/decision_making_pkg
+
+Installed /home/laptop_jhp/ros2_ws/build/decision_making_pkg
+running symlink_data

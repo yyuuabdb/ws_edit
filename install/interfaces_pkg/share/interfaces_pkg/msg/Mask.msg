@@ -1,0 +1,1 @@
+/home/laptop_jhp/ros2_ws/src/interfaces_pkg/msg/Mask.msg

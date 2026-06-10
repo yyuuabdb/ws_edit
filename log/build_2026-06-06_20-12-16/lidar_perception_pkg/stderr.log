@@ -1,0 +1,2 @@
+/home/laptop_jhp/.local/lib/python3.10/site-packages/setuptools/command/easy_install.py:324: UserWarning: Unbuilt egg for camera-perception-pkg [unknown version] (/home/laptop_jhp/ros2_ws/build/camera_perception_pkg)
+  self.local_index = Environment(self.shadow_path + sys.path)

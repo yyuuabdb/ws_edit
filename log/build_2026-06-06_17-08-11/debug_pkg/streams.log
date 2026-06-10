@@ -1,0 +1,18 @@
+[1.161s] Invoking command in '/home/laptop_jhp/ros2_ws/build/debug_pkg': PYTHONPATH=/home/laptop_jhp/ros2_ws/build/debug_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/laptop_jhp/ros2_ws/install/debug_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/laptop_jhp/ros2_ws/build/debug_pkg/build --no-deps symlink_data
+[1.340s] running develop
+[1.439s] running egg_info
+[1.439s] writing debug_pkg.egg-info/PKG-INFO
+[1.439s] writing dependency_links to debug_pkg.egg-info/dependency_links.txt
+[1.439s] writing entry points to debug_pkg.egg-info/entry_points.txt
+[1.440s] writing requirements to debug_pkg.egg-info/requires.txt
+[1.440s] writing top-level names to debug_pkg.egg-info/top_level.txt
+[1.441s] reading manifest file 'debug_pkg.egg-info/SOURCES.txt'
+[1.441s] writing manifest file 'debug_pkg.egg-info/SOURCES.txt'
+[1.442s] running build_ext
+[1.442s] Creating /home/laptop_jhp/ros2_ws/install/debug_pkg/lib/python3.10/site-packages/debug-pkg.egg-link (link to .)
+[1.443s] Installing path_visualizer_node script to /home/laptop_jhp/ros2_ws/install/debug_pkg/lib/debug_pkg
+[1.443s] Installing yolov8_visualizer_node script to /home/laptop_jhp/ros2_ws/install/debug_pkg/lib/debug_pkg
+[1.443s] 
+[1.443s] Installed /home/laptop_jhp/ros2_ws/build/debug_pkg
+[1.443s] running symlink_data
+[1.472s] Invoked command in '/home/laptop_jhp/ros2_ws/build/debug_pkg' returned '0': PYTHONPATH=/home/laptop_jhp/ros2_ws/build/debug_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/laptop_jhp/ros2_ws/install/debug_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/laptop_jhp/ros2_ws/build/debug_pkg/build --no-deps symlink_data

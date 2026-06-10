@@ -1,0 +1,2 @@
+Invoking command in '/home/laptop_jhp/ros2_ws/build/interfaces_pkg': /usr/bin/cmake /home/laptop_jhp/ros2_ws/src/interfaces_pkg -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/laptop_jhp/ros2_ws/install/interfaces_pkg
+Invoked command in '/home/laptop_jhp/ros2_ws/build/interfaces_pkg' returned '1': /usr/bin/cmake /home/laptop_jhp/ros2_ws/src/interfaces_pkg -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/laptop_jhp/ros2_ws/install/interfaces_pkg

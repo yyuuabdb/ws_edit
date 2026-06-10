@@ -9,6 +9,7 @@ from rclpy.qos import QoSHistoryPolicy
 from rclpy.qos import QoSDurabilityPolicy
 from rclpy.qos import QoSReliabilityPolicy
 
+import time
 import sys
 import cv2
 import os
@@ -18,10 +19,10 @@ import os
 PUB_TOPIC_NAME = 'image_raw'
 
 # 데이터 입력 소스: 'camera', 'image', 또는 'video' 중 택1하여 입력
-DATA_SOURCE = 'video'
+DATA_SOURCE = 'camera'
 
 # 카메라(웹캠) 장치 번호 (ls /dev/video* 명령을 터미널 창에 입력하여 확인)
-CAM_NUM = 0
+CAM_NUM = 4
 
 # 이미지 데이터가 들어있는 디렉토리의 경로를 입력
 IMAGE_DIRECTORY_PATH = 'src/camera_perception_pkg/camera_perception_pkg/lib/Collected_Datasets/sample_dataset'
@@ -122,7 +123,7 @@ class ImagePublisherNode(Node):
                         self.get_logger().info('Published image: %s' % img_file)
                         cv2.imshow('Saved Image', img)
                         cv2.waitKey(1)
-                
+                #time.sleep(10)
                 self.img_num += 1
                 break
             else:

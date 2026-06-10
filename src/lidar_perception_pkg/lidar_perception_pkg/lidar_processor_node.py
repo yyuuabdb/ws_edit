@@ -44,11 +44,11 @@ class LidarSensorDataProcessor(Node):
         ranges = msg.ranges
         intensities = msg.intensities
 
-        msg = LPFL.rotate_lidar_data(msg, offset = 0) # offset은 0부터 359까지의 값을 입력
-        msg = LPFL.flip_lidar_data(msg, pivot_angle = 0) # pivot_angle은 0부터 359까지의 값을 입력
+        msg = LPFL.rotate_lidar_data(msg, offset = 270) # offset은 0부터 359까지의 값을 입력
+        #msg = LPFL.flip_lidar_data(msg, pivot_angle = 90) # pivot_angle은 0부터 359까지의 값을 입력
         self.publisher.publish(msg)
-        self.get_logger().info(f'Received scan with {len(ranges)} ranges and {len(intensities)} intensities')
-
+        self.get_logger().info(f'Received scan with {len(ranges)} ranges and {len(intensities)} intensities\n')
+        self.get_logger().info(f'0:{msg.ranges[0]},\n 90:{msg.ranges[90]},\n 173:{msg.ranges[173]},\n 170:{msg.ranges[170]}\n')
 def main(args=None):
     rclpy.init(args=args)
     lidar_processor = LidarSensorDataProcessor()

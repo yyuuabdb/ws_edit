@@ -1,0 +1,24 @@
+[1.085s] Invoking command in '/home/laptop_jhp/ros2_ws/build/serial_communication_pkg': PYTHONPATH=/home/laptop_jhp/ros2_ws/build/serial_communication_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/laptop_jhp/ros2_ws/install/serial_communication_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/laptop_jhp/ros2_ws/build/serial_communication_pkg/build --no-deps symlink_data
+[1.260s] running develop
+[1.358s] running egg_info
+[1.358s] creating serial_communication_pkg.egg-info
+[1.358s] writing serial_communication_pkg.egg-info/PKG-INFO
+[1.358s] writing dependency_links to serial_communication_pkg.egg-info/dependency_links.txt
+[1.358s] writing entry points to serial_communication_pkg.egg-info/entry_points.txt
+[1.358s] writing requirements to serial_communication_pkg.egg-info/requires.txt
+[1.358s] writing top-level names to serial_communication_pkg.egg-info/top_level.txt
+[1.358s] writing manifest file 'serial_communication_pkg.egg-info/SOURCES.txt'
+[1.359s] reading manifest file 'serial_communication_pkg.egg-info/SOURCES.txt'
+[1.360s] writing manifest file 'serial_communication_pkg.egg-info/SOURCES.txt'
+[1.360s] running build_ext
+[1.360s] Creating /home/laptop_jhp/ros2_ws/install/serial_communication_pkg/lib/python3.10/site-packages/serial-communication-pkg.egg-link (link to .)
+[1.361s] Installing serial_sender_node script to /home/laptop_jhp/ros2_ws/install/serial_communication_pkg/lib/serial_communication_pkg
+[1.361s] 
+[1.361s] Installed /home/laptop_jhp/ros2_ws/build/serial_communication_pkg
+[1.361s] running symlink_data
+[1.361s] creating /home/laptop_jhp/ros2_ws/install/serial_communication_pkg/share/ament_index
+[1.362s] creating /home/laptop_jhp/ros2_ws/install/serial_communication_pkg/share/ament_index/resource_index
+[1.362s] creating /home/laptop_jhp/ros2_ws/install/serial_communication_pkg/share/ament_index/resource_index/packages
+[1.362s] symbolically linking /home/laptop_jhp/ros2_ws/build/serial_communication_pkg/resource/serial_communication_pkg -> /home/laptop_jhp/ros2_ws/install/serial_communication_pkg/share/ament_index/resource_index/packages
+[1.362s] symbolically linking /home/laptop_jhp/ros2_ws/build/serial_communication_pkg/package.xml -> /home/laptop_jhp/ros2_ws/install/serial_communication_pkg/share/serial_communication_pkg
+[1.387s] Invoked command in '/home/laptop_jhp/ros2_ws/build/serial_communication_pkg' returned '0': PYTHONPATH=/home/laptop_jhp/ros2_ws/build/serial_communication_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/laptop_jhp/ros2_ws/install/serial_communication_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/laptop_jhp/ros2_ws/build/serial_communication_pkg/build --no-deps symlink_data

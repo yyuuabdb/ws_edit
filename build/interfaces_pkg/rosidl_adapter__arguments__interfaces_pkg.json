@@ -1,0 +1,21 @@
+{
+  "package_name": "interfaces_pkg",
+  "non_idl_tuples": [
+    "/home/laptop_jhp/ros2_ws/src/interfaces_pkg:msg/Point2D.msg",
+    "/home/laptop_jhp/ros2_ws/src/interfaces_pkg:msg/Vector2.msg",
+    "/home/laptop_jhp/ros2_ws/src/interfaces_pkg:msg/Pose2D.msg",
+    "/home/laptop_jhp/ros2_ws/src/interfaces_pkg:msg/BoundingBox2D.msg",
+    "/home/laptop_jhp/ros2_ws/src/interfaces_pkg:msg/BoundingBox3D.msg",
+    "/home/laptop_jhp/ros2_ws/src/interfaces_pkg:msg/Mask.msg",
+    "/home/laptop_jhp/ros2_ws/src/interfaces_pkg:msg/KeyPoint2D.msg",
+    "/home/laptop_jhp/ros2_ws/src/interfaces_pkg:msg/KeyPoint2DArray.msg",
+    "/home/laptop_jhp/ros2_ws/src/interfaces_pkg:msg/KeyPoint3D.msg",
+    "/home/laptop_jhp/ros2_ws/src/interfaces_pkg:msg/KeyPoint3DArray.msg",
+    "/home/laptop_jhp/ros2_ws/src/interfaces_pkg:msg/Detection.msg",
+    "/home/laptop_jhp/ros2_ws/src/interfaces_pkg:msg/DetectionArray.msg",
+    "/home/laptop_jhp/ros2_ws/src/interfaces_pkg:msg/LaneInfo.msg",
+    "/home/laptop_jhp/ros2_ws/src/interfaces_pkg:msg/MotionCommand.msg",
+    "/home/laptop_jhp/ros2_ws/src/interfaces_pkg:msg/TargetPoint.msg",
+    "/home/laptop_jhp/ros2_ws/src/interfaces_pkg:msg/PathPlanningResult.msg"
+  ]
+}
